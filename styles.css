@@ -602,6 +602,11 @@ body {
   border-color: #0A66C2;
   color: #0A66C2 !important;
 }
+.contact-info-chip--youtube i { color: #ff0133}
+.contact-info-chip--youtube:hover{
+  border-color: #ff0133;
+  color: #ff0133 !important;
+}
 .site-footer {
   background: var(--navy);
   padding: 36px 0;
@@ -639,7 +644,8 @@ body {
 }
 .footer-link i { font-size: 0.85rem; }
 .footer-link:hover { color: var(--green); }
-.footer-link--linkedin:hover { color: #5CB8FF; }
+.footer-link--linkedin:hover { color: #0A66C2; }
+.footer-link--youtube:hover { color: #ff0133; }
 
 .reveal {
   opacity: 0;
